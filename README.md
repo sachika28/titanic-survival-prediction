@@ -1,4 +1,4 @@
-Titanic Survival Prediction 🚢🤖
+Titanic Survival Prediction 
 A Machine Learning project that predicts whether a Titanic passenger 
 survived or not based on their age, gender, ticket class and more.
 
